@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "svvisuals",
+  "version": "${version}",
+  "name": "SV Visuals",
+  "description": "SV Visuals — визуальный мод для Minecraft 1.21.4 (Fabric) с ClickGUI, TargetESP, ChinaHat, JumpCircles, Trails, ViewModel и 3D-косметикой.",
+  "authors": ["SV Team"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.svvisuals.SVVisualsClient"
+    ]
+  },
+  "mixins": [
+    "svvisuals.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
